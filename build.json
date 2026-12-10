@@ -1,0 +1,21 @@
+{
+  "AppName": "How-To Guide Maker",
+  "EntryScript": "src\\How-To-Guide-Maker.ps1",
+  "Icon": "assets\\How-To-Guide-Maker.ico",
+  "Side": "Home",
+  "Description": "PowerShell/WPF tool for making big-print, step-by-step how-to guides with pictures, to print or save as Word",
+  "RequireAdmin": false,
+  "Release": {
+    "Files": {
+      "How-To-Guide-Maker.ps1": "src\\How-To-Guide-Maker.ps1",
+      "New-HowToGuideMakerShortcut.ps1": "src\\New-HowToGuideMakerShortcut.ps1",
+      "How-To Guide Maker.cmd": "release\\How-To Guide Maker.cmd",
+      "assets\\How-To-Guide-Maker.ico": "assets\\How-To-Guide-Maker.ico",
+      "assets\\How-To-Guide-Maker.png": "assets\\How-To-Guide-Maker.png",
+      "README.md": "README.md",
+      "CHANGELOG.md": "CHANGELOG.md",
+      "LICENSE": "LICENSE"
+    },
+    "Shortcut": "New-HowToGuideMakerShortcut.ps1"
+  }
+}
