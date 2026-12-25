@@ -34,7 +34,7 @@ $ErrorActionPreference = 'Stop'
 # The version lives here and in CHANGELOG.md; Build.cmd stops if they disagree.
 # Two-digit minor: 1.00, 1.01 ... 1.10. The release folder is "How-To Guide Maker v<version>".
 $script:AppName     = 'How-To Guide Maker'
-$script:AppVersion  = '1.00'
+$script:AppVersion  = '1.01'
 $script:Description = 'PowerShell/WPF tool for making big-print, step-by-step how-to guides with pictures, to print or save as Word'
 $script:Copyright   = 'Copyright (c) 2026 Jason Rhodes'
 $script:RepoUrl     = 'https://github.com/jason4bury/How-To-Guide-Maker'
@@ -543,9 +543,10 @@ Table: a small table. Type one row a line and put a | between the boxes, such as
 
 PICTURES
 Picture... puts a picture from a file with the step (a photo of the remote, a screenshot). Paste picture puts in a picture you've copied, such as a screenshot: press Windows+Shift+S, drag round the part of the screen you want, then Paste picture (or Ctrl+V in the step's words). You can also drag a picture file onto a step. Picture size is Small, Medium or Large on the page. Remove picture takes it off the step.
+Add a step with a picture... (under the steps) adds a new step and asks for its picture file straight away; Add a step with a pasted picture adds a new step with the picture you've copied.
 
 LITTLE PICTURES IN THE WORDS
-A little picture sits in the middle of a line, such as a picture of a button: Press the [Play] button. Little pictures... keeps the guide's little pictures, each with a name: add one from a file or paste it, then type its name in square brackets in any step, such as [Play], and the picture is shown there. The Little picture button on a step puts one in where you're typing. Renaming a little picture changes it in the steps too.
+A little picture sits in the middle of a line, such as a picture of a button: Press the [Play] button. Little pictures... keeps the guide's little pictures, each with a name: add one with Add from a file... or paste it, then type its name in square brackets in any step, such as [Play], and the picture is shown there. The Little picture button on a step puts one in where you're typing. Renaming a little picture changes it in the steps too.
 
 THE PREVIEW
 The right-hand side shows the guide as it will print, and changes as you type. Everything is saved as you go: there's no Save button.
