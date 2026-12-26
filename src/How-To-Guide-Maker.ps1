@@ -34,7 +34,7 @@ $ErrorActionPreference = 'Stop'
 # The version lives here and in CHANGELOG.md; Build.cmd stops if they disagree.
 # Two-digit minor: 1.00, 1.01 ... 1.10. The release folder is "How-To Guide Maker v<version>".
 $script:AppName     = 'How-To Guide Maker'
-$script:AppVersion  = '1.01'
+$script:AppVersion  = '1.02'
 $script:Description = 'PowerShell/WPF tool for making big-print, step-by-step how-to guides with pictures, to print or save as Word'
 $script:Copyright   = 'Copyright (c) 2026 Jason Rhodes'
 $script:RepoUrl     = 'https://github.com/jason4bury/How-To-Guide-Maker'
@@ -139,7 +139,7 @@ function Test-DarkLook {
         'Dark' { return $true }
         'System' {
             try { return ([int](Get-ItemProperty 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Themes\Personalize' -Name AppsUseLightTheme -ErrorAction Stop).AppsUseLightTheme -eq 0) }
-            catch { return $false }
+            catch { return $false }  # no Windows look setting saved: use the light look
         }
         default { return $false }
     }

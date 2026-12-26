@@ -6,7 +6,7 @@
 
 Make big-print, step-by-step how-to guides with pictures, ready to print or save as Word.
 
-![Version](https://img.shields.io/badge/version-v1.01-blue) ![Platform](https://img.shields.io/badge/platform-Windows-0078D6) ![PowerShell](https://img.shields.io/badge/PowerShell-5.1-5391FE) ![Licence](https://img.shields.io/badge/licence-MIT-green) ![Last commit](https://img.shields.io/github/last-commit/jason4bury/How-To-Guide-Maker)
+![Version](https://img.shields.io/badge/version-v1.02-blue) ![Platform](https://img.shields.io/badge/platform-Windows-0078D6) ![PowerShell](https://img.shields.io/badge/PowerShell-5.1-5391FE) ![Licence](https://img.shields.io/badge/licence-MIT-green) ![Last commit](https://img.shields.io/github/last-commit/jason4bury/How-To-Guide-Maker)
 
 ## ✨ Features
 
@@ -37,7 +37,7 @@ How-To Guide Maker is a PowerShell/WPF tool for making clear, big-print guides f
 
 ## 📦 Installation
 
-1. Download `How-To-Guide-Maker-v1.01.zip` from the [latest release](../../releases/latest) and unzip it wherever you like to keep it.
+1. Download `How-To-Guide-Maker-v1.02.zip` from the [latest release](../../releases/latest) and unzip it wherever you like to keep it.
 2. Double-click **How-To Guide Maker.cmd** in the unzipped folder. It makes a **How-To Guide Maker** shortcut there and in the Start menu, and starts the tool. From then on, use the shortcut, the Start menu or a pinned taskbar button.
 
 Nothing is installed and no Windows settings are changed. The shortcut runs the script with PowerShell's execution policy bypassed for that run only.
