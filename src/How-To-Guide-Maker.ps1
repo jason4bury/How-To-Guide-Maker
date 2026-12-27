@@ -34,7 +34,7 @@ $ErrorActionPreference = 'Stop'
 # The version lives here and in CHANGELOG.md; Build.cmd stops if they disagree.
 # Two-digit minor: 1.00, 1.01 ... 1.10. The release folder is "How-To Guide Maker v<version>".
 $script:AppName     = 'How-To Guide Maker'
-$script:AppVersion  = '1.02'
+$script:AppVersion  = '1.03'
 $script:Description = 'PowerShell/WPF tool for making big-print, step-by-step how-to guides with pictures, to print or save as Word'
 $script:Copyright   = 'Copyright (c) 2026 Jason Rhodes'
 $script:RepoUrl     = 'https://github.com/jason4bury/How-To-Guide-Maker'
@@ -525,74 +525,131 @@ function Show-About {
 #  Help
 # ---------------------------------------------------------------------------
 $script:HelpText = @'
-WHAT IT DOES
+=== Getting started
+## What it does
 How-To Guide Maker makes step-by-step guides in big, clear print, with pictures: how to use the TV remote, how to make a video call, how to set the heating. You type the steps, add pictures, and see the guide as it will print while you go. Print it, or save it as a Word document, a PDF or a web page.
-
-A NEW GUIDE
+## A new guide
 New guide starts one. The guide opens on its Front page: give it a title (such as Using the TV), a line under the title if you like (such as For Mum, or Sky Q and the Sony TV), a few words to start with, and any notes for the end. Text size (Large, Extra large or Huge), the font and the paper size are here too, with Start each how-to on a new page and List the how-tos at the start.
 Changed your mind? Cancel new guide (by New guide) or Cancel this guide (on the Front page) throws the new guide away and goes back to the one you had open. If you've typed anything in it, it asks first, and what you typed goes to the Recycle Bin.
-
-HOW-TOS AND STEPS
-A guide is made of how-tos, each a heading and its steps. Add a how-to (in the In this guide list) starts one: type its heading, such as How to watch a recorded programme, then Add a step for each step. The arrows move a how-to or a step up and down, and the cross takes it away.
-Added a how-to and changed your mind? Cancel (next to Add a how-to, while that how-to is open) takes it away and goes back to where you were. It asks first if you've typed anything in it.
-Each step is one of four kinds (the box at the top of the step):
-Numbered step: the step's number in a coloured box, then the words. Numbers start at 1 in each how-to.
-Plain text: words with no number, for explaining something.
-Note box: words in a tinted box, for something to remember, such as Don't press the red button.
-Table: a small table. Type one row a line and put a | between the boxes, such as Speed | Presses. The first line is the headings.
-
-PICTURES
-Picture... puts a picture from a file with the step (a photo of the remote, a screenshot). Paste picture puts in a picture you've copied, such as a screenshot: press Windows+Shift+S, drag round the part of the screen you want, then Paste picture (or Ctrl+V in the step's words). You can also drag a picture file onto a step. Picture size is Small, Medium or Large on the page. Remove picture takes it off the step.
-Add a step with a picture... (under the steps) adds a new step and asks for its picture file straight away; Add a step with a pasted picture adds a new step with the picture you've copied.
-
-LITTLE PICTURES IN THE WORDS
-A little picture sits in the middle of a line, such as a picture of a button: Press the [Play] button. Little pictures... keeps the guide's little pictures, each with a name: add one with Add from a file... or paste it, then type its name in square brackets in any step, such as [Play], and the picture is shown there. The Little picture button on a step puts one in where you're typing. Renaming a little picture changes it in the steps too.
-
-THE PREVIEW
+## The preview
 The right-hand side shows the guide as it will print, and changes as you type. Everything is saved as you go: there's no Save button.
 
-PRINT, WORD, PDF AND WEB PAGE
-Print... prints the guide; each page has the guide's title and the page number at the foot. Save as... makes a Word document (.docx, Word isn't needed to make it), a PDF (Windows asks where to save it) or a web page (one .html file with the pictures inside it, to email or open in any browser).
+=== How-tos and steps
+## How-tos and steps
+A guide is made of how-tos, each a heading and its steps. Add a how-to (in the In this guide list) starts one: type its heading, such as How to watch a recorded programme, then Add a step for each step. The arrows move a how-to or a step up and down, and the cross takes it away.
+Added a how-to and changed your mind? Cancel (next to Add a how-to, while that how-to is open) takes it away and goes back to where you were. It asks first if you've typed anything in it.
+## Kinds of step
+Each step is one of four kinds (the box at the top of the step):
+- Numbered step: the step's number in a coloured box, then the words. Numbers start at 1 in each how-to.
+- Plain text: words with no number, for explaining something.
+- Note box: words in a tinted box, for something to remember, such as Don't press the red button.
+- Table: a small table. Type one row a line and put a | between the boxes, such as Speed | Presses. The first line is the headings.
 
-OLD GUIDES IN WORD
+=== Pictures
+## Pictures
+- Picture... puts a picture from a file with the step (a photo of the remote, a screenshot).
+- Paste picture puts in a picture you've copied, such as a screenshot: press Windows+Shift+S, drag round the part of the screen you want, then Paste picture (or Ctrl+V in the step's words).
+- You can also drag a picture file onto a step.
+- Picture size is Small, Medium or Large on the page. Remove picture takes it off the step.
+- Add a step with a picture... (under the steps) adds a new step and asks for its picture file straight away; Add a step with a pasted picture adds a new step with the picture you've copied.
+## Little pictures in the words
+A little picture sits in the middle of a line, such as a picture of a button: Press the [Play] button.
+- Little pictures... keeps the guide's little pictures, each with a name: add one with Add from a file... or paste it, then type its name in square brackets in any step, such as [Play], and the picture is shown there.
+- The Little picture button on a step puts one in where you're typing.
+- Renaming a little picture changes it in the steps too.
+
+=== Saving and printing
+## Print, Word, PDF and web page
+- Print... prints the guide; each page has the guide's title and the page number at the foot.
+- Save as... makes a Word document (.docx, Word isn't needed to make it), a PDF (Windows asks where to save it) or a web page (one .html file with the pictures inside it, to email or open in any browser).
+## Old guides in Word
 Read a Word guide... reads a guide you typed in Word (.docx, or .doc when Word is on the PC) into a new guide. Headings (Word's heading styles, lines in bold, or lines starting How to) start a how-to, other lines become steps, tables become tables, and the pictures come in too: a picture in the middle of a line becomes a little picture. Look it over afterwards and change any step's kind: the Word file is only read, never changed.
 
-FINDING A GUIDE
+=== More
+## Finding a guide
 The Find box shows only guides with all the words you type, in the title or anywhere in the guide; Clear empties it. More... makes a copy of a guide (to start a similar one) or removes it (to the Recycle Bin).
-
-BACKUPS
+## Backups
 Backup... saves every guide, with its pictures, as one zip file, and Restore a backup puts one back (what you had is saved first in the Backups folder, just in case).
-
-SETTINGS
+## Settings
 Settings has the look (Light, Dark or the same as Windows; the look is used from the next start) and opens the folder the guides are kept in. Settings stays open after Save; Close shuts it.
-
-WHERE YOUR GUIDES ARE KEPT
+## Where your guides are kept
 Everything is kept on this PC in %APPDATA%\How-To Guide Maker: a folder for each guide (its words and pictures), settings.json and the Backups folder. About shows the full path. Nothing is sent anywhere.
 '@
 
 function Show-Help {
+    <# Help, one page per topic (buttons along the top). -Topic opens a page, such as More. #>
+    param([string]$Topic = 'Getting started', $Owner = $script:Window)
     $x = @'
 <Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Width="740" Height="680" ShowInTaskbar="False" WindowStartupLocation="CenterOwner"
-        FontFamily="Segoe UI" FontSize="13.5" Background="{Card}" Foreground="{Ink}">
+        Width="1100" Height="880" ShowInTaskbar="False" WindowStartupLocation="CenterOwner"
+        FontFamily="Segoe UI" FontSize="14.5" Background="{Card}" Foreground="{Ink}">
   <Window.Resources>
 STYLES
   </Window.Resources>
-  <DockPanel Margin="22,18,22,16">
+  <DockPanel Margin="24,18,24,16">
+    <WrapPanel x:Name="HelpTabs" DockPanel.Dock="Top" Margin="0,0,0,14"/>
     <Button x:Name="HelpClose" DockPanel.Dock="Bottom" Content="Close" HorizontalAlignment="Right" MinWidth="80" Margin="0,14,0,0" IsCancel="True" IsDefault="True"/>
-    <ScrollViewer VerticalScrollBarVisibility="Auto"><TextBlock x:Name="HelpText" TextWrapping="Wrap" LineHeight="21" Margin="0,0,10,0"/></ScrollViewer>
+    <Border BorderBrush="{Line}" BorderThickness="0,1,0,0" Padding="0,10,0,0">
+      <ScrollViewer x:Name="HelpScroll" VerticalScrollBarVisibility="Auto"><StackPanel x:Name="HelpHost" Margin="0,0,14,0" MaxWidth="880" HorizontalAlignment="Left"/></ScrollViewer>
+    </Border>
   </DockPanel>
 </Window>
 '@
-    $w = New-XamlWindow $x $script:Window
+    $w = New-XamlWindow $x $Owner
     $w.Title = "$script:AppName Help"
-    $tb = $w.FindName('HelpText')
+    $pages = [ordered]@{}
+    $name = ''
     foreach ($line in ($script:HelpText -split "`r?`n")) {
-        if ($tb.Inlines.Count) { $tb.Inlines.Add((New-Object Windows.Documents.LineBreak)) }
-        $run = New-Object Windows.Documents.Run $line
-        if ($line -cmatch '^[A-Z][A-Z ,?]+$') { $run.FontWeight = 'SemiBold'; $run.Foreground = Get-Brush 'Accent' }
-        $tb.Inlines.Add($run)
+        if ($line -match '^=== (.+)$') { $name = $Matches[1]; $pages[$name] = New-Object System.Collections.Generic.List[string]; continue }
+        if ($name) { $pages[$name].Add($line) }
     }
+    $state = @{ Window = $w; Pages = $pages; Host = $w.FindName('HelpHost'); Scroll = $w.FindName('HelpScroll'); Tabs = $w.FindName('HelpTabs'); Buttons = @{} }
+    $state.Show = {
+        param($st, [string]$Page)
+        $hostPanel = $st.Host
+        $hostPanel.Children.Clear()
+        foreach ($k in $st.Buttons.Keys) {
+            $b = $st.Buttons[$k]
+            if ($k -eq $Page) { $b.Style = $st.Window.FindResource('Accent') } else { $b.ClearValue([Windows.FrameworkElement]::StyleProperty) }
+        }
+        $title = New-Object Windows.Controls.TextBlock
+        $title.Text = $Page; $title.FontSize = 22; $title.FontWeight = 'SemiBold'; $title.Margin = '0,0,0,4'
+        [void]$hostPanel.Children.Add($title)
+        foreach ($line in $st.Pages[$Page]) {
+            if (-not $line.Trim()) { continue }
+            $tb = New-Object Windows.Controls.TextBlock
+            $tb.TextWrapping = 'Wrap'; $tb.LineHeight = 22
+            if ($line -match '^## (.+)$') {
+                $tb.Text = $Matches[1]; $tb.FontWeight = 'SemiBold'; $tb.FontSize = 16; $tb.Foreground = Get-Brush 'Accent'; $tb.Margin = '0,16,0,6'
+                [void]$hostPanel.Children.Add($tb); continue
+            }
+            $mark = ''
+            if ($line -match '^(\d+)\. (.+)$') { $mark = "$($Matches[1])."; $line = $Matches[2] }
+            elseif ($line -match '^- (.+)$') { $mark = [string][char]0x2022; $line = $Matches[1] }
+            if ($mark) {
+                $row = New-Object Windows.Controls.DockPanel
+                $row.Margin = '6,2,0,4'
+                $m = New-Object Windows.Controls.TextBlock
+                $m.Text = $mark; $m.Width = 26; $m.Foreground = Get-Brush 'Accent'; $m.FontWeight = 'SemiBold'; $m.LineHeight = 22
+                [Windows.Controls.DockPanel]::SetDock($m, 'Left')
+                $tb.Text = $line
+                [void]$row.Children.Add($m); [void]$row.Children.Add($tb)
+                [void]$hostPanel.Children.Add($row); continue
+            }
+            $tb.Text = $line; $tb.Margin = '0,0,0,6'
+            [void]$hostPanel.Children.Add($tb)
+        }
+        $st.Scroll.ScrollToTop()
+    }
+    foreach ($p in $pages.Keys) {
+        $b = New-Object Windows.Controls.Button
+        $b.Content = $p; $b.Margin = '0,0,8,8'; $b.MinWidth = 90; $b.Tag = @{ St = $state; Page = $p }
+        $b.Add_Click({ & $this.Tag.St.Show $this.Tag.St $this.Tag.Page })
+        $state.Buttons[$p] = $b
+        [void]$state.Tabs.Children.Add($b)
+    }
+    if (-not $pages.Contains($Topic)) { $Topic = @($pages.Keys)[0] }
+    & $state.Show $state $Topic
     $w.FindName('HelpClose').Add_Click({ [Windows.Window]::GetWindow($this).Close() })
     [void]$w.ShowDialog()
 }
