@@ -37,7 +37,7 @@ How-To Guide Maker is a PowerShell/WPF tool for making clear, big-print guides f
 
 ## 📦 Installation
 
-1. Download `How-To-Guide-Maker-v1.02.zip` from the [latest release](../../releases/latest) and unzip it wherever you like to keep it.
+1. Download `How-To-Guide-Maker-v1.03.zip` from the [latest release](../../releases/latest) and unzip it wherever you like to keep it.
 2. Double-click **How-To Guide Maker.cmd** in the unzipped folder. It makes a **How-To Guide Maker** shortcut there and in the Start menu, and starts the tool. From then on, use the shortcut, the Start menu or a pinned taskbar button.
 
 Nothing is installed and no Windows settings are changed. The shortcut runs the script with PowerShell's execution policy bypassed for that run only.
